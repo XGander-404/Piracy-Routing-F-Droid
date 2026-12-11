@@ -20,20 +20,6 @@ IPFS is a content-addressed distribution protocol, not an anonymity network. Run
 
 Always keep repository signature verification and APK signature verification enabled.
 
-## Documentation
-
-### English
-
-- [Preparation](./Preparation.EN.md)
-- [Set Routing and Test](./Set-Routing-and-Test.EN.md)
-- [FAQ](./FAQ.EN.md)
-
-### Русский
-
-- [Подготовка](./Preparation.RU.md)
-- [Настройка маршрута и проверка](./Set-Routing-and-Test.RU.md)
-- [Часто задаваемые вопросы](./FAQ.RU.md)
-
 ## Supported Components
 
 - [F-Droid](https://f-droid.org/)
