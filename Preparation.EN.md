@@ -29,7 +29,7 @@ pkg install tor y
 
 ### Option B — Nym Mixnet through Pollux
 
-Nym Mixnet is an alternative to Tor. It uses multi-hop message routing and mixing to make traffic analysis more difficult. The trade-off is additional latency, so downloads may take longer.
+Nym Mixnet, is an alternative to Tor. It uses multi-hop message routing and mixing to make traffic analysis more difficult. The trade-off is additional latency, so downloads may take longer.
 
 If you are willing to wait approximately 30 seconds to 3 minutes or longer, depending on network conditions and download size, you can try this option. This is an estimate, not a guaranteed download time.
 
