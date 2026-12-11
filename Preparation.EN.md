@@ -25,4 +25,27 @@ Basic package installation:
 
 ```bash
 pkg update
-pkg install tor -y
+pkg install tor y
+
+### Option B — Nym Mixnet through Pollux
+
+Nym Mixnet is an alternative to Tor. It uses multi-hop message routing and mixing to make traffic analysis more difficult. The trade-off is additional latency, so downloads may take longer.
+
+If you are willing to wait approximately 30 seconds to 3 minutes or longer, depending on network conditions and download size, you can try this option. This is an estimate, not a guaranteed download time.
+
+**Pollux** is a third-party SOCKS5 client for Nym Mixnet that works in Termux on Android.
+
+Project repository:
+https://github.com/Ch1ffr3punk/Pollux
+
+#### Installation in Termux
+
+Open Termux and run:
+
+```bash
+cd $HOME
+curl -O https://github.com/Ch1ffr3punk/Pollux/releases/download/v0.1.0/pollux
+curl -O https://github.com/Ch1ffr3punk/Pollux/releases/download/v0.1.0/pollux.json
+mv pollux.json .pollux.json
+chmod 700 pollux
+mv pollux $PREFIX/bin/
